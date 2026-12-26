@@ -42,6 +42,7 @@ Run continuously:
 ```powershell
 WslgCursorFixMonitor.exe
 ```
+You might notice the window or mouse flicker briefly, and then it is complete.
 
 ## Autostart
 
