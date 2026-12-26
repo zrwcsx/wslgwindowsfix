@@ -1,17 +1,17 @@
-我两眼一瞪发现移动窗口就可以解决这个 WSLg 高DPI下鼠标指针错位的问题
+我在某一天的使用中注意到移动窗口就可以解决这个 WSLg 高DPI下鼠标指针错位的问题，尽管这并不优雅，还可能存在杀软误报和反作弊误报的问题
 
 请以 High 完整性级别 运行。Windows UIPI 会阻止从 Medium 进程注入键盘/鼠标事件
 
-匹配规则：窗口进程为 `msrdc`，父进程为 `wslhost`；不依赖安装路径和标题。
+默认匹配msrdc和wslhost
 
 ## 目录
 - `WslgCursorFix.cs` — 主程序
-- `WslgCursorFix.manifest` — UAC 提权 manifest
-- `build.ps1` — .NET Framework 4.x构建
-- `WslgCursorFix.exe` — 控制台版
-  - `--once`：修复当前所有匹配的 WSLg 窗口
+- `WslgCursorFix.manifest` — 提权
+- `build.ps1` — 构建
+- `WslgCursorFix.exe` — console版
+  - `--once`：仅一次修复
   - `--list`：列出匹配的窗口
-- `WslgCursorFixMonitor.exe` — 无控制台版，默认 `--monitor`，后台监控新窗口和最大化恢复
+- `WslgCursorFixMonitor.exe` — 后台运行，默认以 `--monitor`参数运行，间隔一定时长轮询窗口 然后执行操作
 - 日志：`%LOCALAPPDATA%\WslgCursorFix.log`
 
 ## 构建
