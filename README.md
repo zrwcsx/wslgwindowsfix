@@ -42,6 +42,7 @@ WslgCursorFix.exe --list
 WslgCursorFixMonitor.exe
 ```
 
+你可能会注意到窗口或鼠标指针闪了一下 然后它就完成修复了
 
 ## 开机自启
 
