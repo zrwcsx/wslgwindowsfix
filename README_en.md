@@ -1,6 +1,5 @@
 # WSLg Cursor Fix
-
-A tiny tool attempting to fix WSLg high-DPI cursor offset.
+While using it one day, I noticed that moving the window could probably fixes this WSLg high-DPI cursor misalignment issue —though it isn't elegant and can still trigger false positives from antivirus and anticheat.
 
 Run at **High** integrity level — Windows UIPI blocks keyboard/mouse input injection from Medium-integrity processes.
 
